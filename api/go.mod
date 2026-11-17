@@ -2,7 +2,7 @@ module github.com/ytsaurus/ytsaurus-k8s-operator/api
 
 go 1.24.13
 
-toolchain go1.25.11
+toolchain go1.26.11
 
 require (
 	k8s.io/api v0.32.12

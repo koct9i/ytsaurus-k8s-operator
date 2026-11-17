@@ -47,7 +47,7 @@ YTSAURUS_SPEC ?= config/samples/cluster_v1_cri.yaml
 ENVTEST_K8S_VERSION ?= 1.24.2
 
 ## https://github.com/cert-manager/cert-manager
-CERT_MANAGER_VERSION ?= v1.19.5
+CERT_MANAGER_VERSION ?= v1.19.6
 
 ## https://github.com/cert-manager/trust-manager
 TRUST_MANAGER_VERSION ?= v0.22.1

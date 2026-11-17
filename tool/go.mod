@@ -1,6 +1,6 @@
 module github.com/ytsaurus/ytsaurus-k8s-operator/tool
 
-go 1.25.11
+go 1.26.11
 
 tool (
 	github.com/elastic/crd-ref-docs
